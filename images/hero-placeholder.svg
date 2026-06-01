@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#9b7771"/><stop offset=".5" stop-color="#c5a49c"/><stop offset="1" stop-color="#665654"/></linearGradient></defs>
+  <path fill="url(#g)" d="M0 0h1600v1000H0z"/>
+  <circle cx="1270" cy="200" r="240" fill="#ead5cc" opacity=".2"/>
+  <circle cx="290" cy="880" r="310" fill="#453c3a" opacity=".2"/>
+  <text x="800" y="515" fill="#fff" font-family="Georgia,serif" font-size="34" opacity=".68" text-anchor="middle">Euer Lieblingsfoto für den Startbereich</text>
+</svg>

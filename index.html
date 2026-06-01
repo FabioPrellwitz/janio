@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Eine persönliche digitale Erinnerung an unsere gemeinsame Geschichte."
+    >
+    <title>Unsere Geschichte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero" id="start">
+      <img class="hero__background" src="images/hero-placeholder.svg" alt="">
+      <div class="hero__overlay"></div>
+      <nav class="navigation" aria-label="Hauptnavigation">
+        <a class="navigation__brand" href="#start"><span>F</span>&amp;<span>J</span></a>
+        <div class="navigation__links">
+          <a class="navigation__link" href="#gallery">Momente</a>
+          <a class="navigation__link" href="bucketlist.html">Bucketlist</a>
+          <a class="navigation__link" href="reisen.html">Reisen</a>
+        </div>
+      </nav>
+      <div class="hero__content">
+        <p class="eyebrow">Seit unserem ersten Augenblick</p>
+        <h1>Unsere Geschichte</h1>
+        <p class="hero__subtitle">Eine Reise durch unsere schönsten gemeinsamen Momente</p>
+        <a class="button" href="#timeline">Timeline ansehen <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro section-shell reveal">
+        <p class="eyebrow">Was bleibt</p>
+        <h2>Aus kleinen Augenblicken wurde unser Zuhause.</h2>
+        <p>
+          Manche Erinnerungen sind leise. Andere fühlen sich noch heute an wie der
+          Anfang von etwas Großem. Hier sammeln wir die Momente, die uns zu uns gemacht haben.
+        </p>
+      </section>
+
+      <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
+        <div class="section-heading section-shell reveal">
+          <p class="eyebrow">Kapitel für Kapitel</p>
+          <h2 id="timeline-title">Unsere gemeinsame Zeit</h2>
+        </div>
+
+        <div class="timeline section-shell">
+          <article class="timeline-card reveal">
+            <div class="timeline-card__marker"></div>
+            <div class="timeline-card__content">
+              <p class="timeline-card__date">17. Juni 2023</p>
+              <h3>Der erste gemeinsame Abend</h3>
+              <p>
+                Ein langer Spaziergang, viel zu kalter Kaffee und das Gefühl,
+                dass wir uns schon viel länger kennen.
+              </p>
+              <img class="timeline-card__image--contain" src="images/Timeline/Eins.jpeg" width="1158" alt="Erinnerungsfoto vom 17. Juni 2023">
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__marker"></div>
+            <div class="timeline-card__content">
+              <p class="timeline-card__date">20. August 2023</p>
+              <h3>Unser erster Sommer</h3>
+              <p>
+                Tage ohne Uhr, warme Abende und dieses eine Foto, das uns bis
+                heute sofort wieder ans Meer versetzt.
+              </p>
+              <img src="images/Timeline/Zwei.jpeg" alt="Erinnerungsfoto vom 20. August 2023">
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__marker"></div>
+            <div class="timeline-card__content">
+              <p class="timeline-card__date">19. Dezember 2022</p>
+              <h3>Ein Winter nur für uns</h3>
+              <p>
+                Lichter in den Straßen, gemeinsame Pläne und ein Wochenende,
+                an dem alles ein wenig langsamer sein durfte.
+              </p>
+              <img src="images/moment-03.svg" alt="Platzhalter für ein gemeinsames Winterfoto">
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__marker"></div>
+            <div class="timeline-card__content">
+              <p class="timeline-card__date">03. Juni 2023</p>
+              <h3>Unser Lieblingsort</h3>
+              <p>
+                Eine spontane Auszeit, ein schöner Ausblick und die Erinnerung
+                daran, wie gut sich Ankommen anfühlen kann.
+              </p>
+              <img src="images/moment-04.svg" alt="Platzhalter für ein Foto von einem Lieblingsort">
+            </div>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-card__marker"></div>
+            <div class="timeline-card__content">
+              <p class="timeline-card__date">12. Oktober 2024</p>
+              <h3>Ein neuer Anfang</h3>
+              <p>
+                Zwischen Umzugskartons und Lieblingsmusik wurde aus einem Ort
+                langsam unser gemeinsames Zuhause.
+              </p>
+              <img src="images/moment-05.svg" alt="Platzhalter für ein Foto aus dem gemeinsamen Zuhause">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-heading section-shell reveal">
+          <p class="eyebrow">Ein paar Lieblingsbilder</p>
+          <h2 id="gallery-title">Momente, die bleiben</h2>
+          <p>Klicke auf ein Bild, um es groß anzusehen.</p>
+        </div>
+        <div class="gallery section-shell">
+          <button class="gallery__item gallery__item--tall reveal" type="button" data-image="images/moment-01.svg" data-caption="Der erste gemeinsame Abend">
+            <img src="images/moment-01.svg" alt="Platzhalterbild: Der erste gemeinsame Abend">
+          </button>
+          <button class="gallery__item reveal" type="button" data-image="images/moment-02.svg" data-caption="Unser erster Sommer">
+            <img src="images/moment-02.svg" alt="Platzhalterbild: Unser erster Sommer">
+          </button>
+          <button class="gallery__item reveal" type="button" data-image="images/moment-03.svg" data-caption="Ein Winter nur für uns">
+            <img src="images/moment-03.svg" alt="Platzhalterbild: Ein Winter nur für uns">
+          </button>
+          <button class="gallery__item gallery__item--wide reveal" type="button" data-image="images/moment-04.svg" data-caption="Unser Lieblingsort">
+            <img src="images/moment-04.svg" alt="Platzhalterbild: Unser Lieblingsort">
+          </button>
+          <button class="gallery__item reveal" type="button" data-image="images/moment-05.svg" data-caption="Ein neuer Anfang">
+            <img src="images/moment-05.svg" alt="Platzhalterbild: Ein neuer Anfang">
+          </button>
+          <button class="gallery__item reveal" type="button" data-image="images/moment-06.svg" data-caption="Ein stiller Lieblingsmoment">
+            <img src="images/moment-06.svg" alt="Platzhalterbild: Ein stiller Lieblingsmoment">
+          </button>
+        </div>
+      </section>
+
+      <section class="future">
+        <div class="future__background"></div>
+        <div class="future__content section-shell reveal">
+          <p class="eyebrow">Was vor uns liegt</p>
+          <h2>Und das Schönste kommt noch.</h2>
+          <p>
+            Hier ist Platz für unsere gemeinsamen Träume, für Orte, die wir noch
+            sehen möchten, für kleine Versprechen und all die Kapitel, die erst noch entstehen.
+          </p>
+          <div class="future__goals">
+            <span>Neue Orte entdecken</span>
+            <span>Unser Zuhause gestalten</span>
+            <span>Mehr Sonntage ohne Pläne</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Für all die Erinnerungen, die waren, und die, die noch auf uns warten.</p>
+      <a href="#start" aria-label="Zurück nach oben">Nach oben ↑</a>
+    </footer>
+
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Bildansicht" aria-hidden="true">
+      <button class="lightbox__close" type="button" aria-label="Bildansicht schließen">×</button>
+      <img class="lightbox__image" src="" alt="">
+      <p class="lightbox__caption"></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

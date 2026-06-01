@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unsere gemeinsame Bucketlist voller Pläne, Wünsche und Erinnerungen.">
+    <title>Unsere Bucketlist | F&amp;J</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css?v=5">
+  </head>
+  <body>
+    <header class="subpage-hero">
+      <nav class="navigation" aria-label="Hauptnavigation">
+        <a class="navigation__brand" href="index.html"><span>F</span>&amp;<span>J</span></a>
+        <div class="navigation__links">
+          <a class="navigation__link" href="index.html">Unsere Geschichte</a>
+          <a class="navigation__link navigation__link--active" href="bucketlist.html">Bucketlist</a>
+          <a class="navigation__link" href="reisen.html">Reisen</a>
+        </div>
+      </nav>
+      <div class="subpage-hero__content section-shell">
+        <p class="eyebrow">Was wir noch erleben möchten</p>
+        <h1>Unsere Bucketlist</h1>
+        <p>
+          Große Träume, kleine Abenteuer und Platz für die Bilder, die dabei entstehen.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="bucketlist-intro section-shell reveal">
+        <div>
+          <p class="eyebrow">Gemeinsame Pläne</p>
+          <h2>Für alles, was noch vor uns liegt.</h2>
+        </div>
+      </section>
+
+      <section class="bucketlist-grid section-shell" aria-label="Unsere Bucketlist">
+        <article class="bucket-card reveal" data-bucket-id="northern-lights">
+          <div class="bucket-card__image" role="button" tabindex="0" aria-label="Erinnerungsfotos zu Polarlichter sehen öffnen">
+            <img src="images/Bucketlist/Polarlichter.jpg" alt="Polarlichter am Nachthimmel">
+            <span class="bucket-card__status">Noch offen</span>
+          </div>
+          <div class="bucket-card__content">
+            <p class="bucket-card__number">01</p>
+            <h3>Polarlichter sehen</h3>
+            <p>Gemeinsam in den Norden reisen und einmal unter tanzendem Himmel stehen.</p>
+            <button class="bucket-card__toggle" type="button">Als erledigt markieren</button>
+          </div>
+        </article>
+
+        <article class="bucket-card reveal" data-bucket-id="roadtrip">
+          <div class="bucket-card__image" role="button" tabindex="0" aria-label="Erinnerungsfotos zum Roadtrip öffnen">
+            <img src="images/Bucketlist/Roadtrip.jpg" alt="Roadtrip durch eine weite Landschaft">
+            <span class="bucket-card__status">Noch offen</span>
+          </div>
+          <div class="bucket-card__content">
+            <p class="bucket-card__number">02</p>
+            <h3>Ein Roadtrip ohne festen Plan</h3>
+            <p>Lieblingsmusik an, ein paar Tage Zeit und einfach der schönsten Straße folgen.</p>
+            <button class="bucket-card__toggle" type="button">Als erledigt markieren</button>
+          </div>
+        </article>
+
+        <article class="bucket-card reveal" data-bucket-id="cooking-class">
+          <div class="bucket-card__image" role="button" tabindex="0" aria-label="Erinnerungsfotos zum Kochkurs öffnen">
+            <img src="images/Bucketlist/Kochkurs.avif" alt="Gemeinsamer Kochkurs">
+            <span class="bucket-card__status">Noch offen</span>
+          </div>
+          <div class="bucket-card__content">
+            <p class="bucket-card__number">03</p>
+            <h3>Zusammen einen Kochkurs machen</h3>
+            <p>Etwas Neues lernen und einen Abend lang mindestens so viel lachen wie kochen.</p>
+            <button class="bucket-card__toggle" type="button">Als erledigt markieren</button>
+          </div>
+        </article>
+
+        <article class="bucket-card reveal" data-bucket-id="paris">
+          <div class="bucket-card__image" role="button" tabindex="0" aria-label="Erinnerungsfotos zu Paris öffnen">
+            <img src="images/Bucketlist/Paris.webp" alt="Paris mit Blick auf den Eiffelturm">
+            <span class="bucket-card__status">Noch offen</span>
+          </div>
+          <div class="bucket-card__content">
+            <p class="bucket-card__number">04</p>
+            <h3>Ein Wochenende in Paris</h3>
+            <p>Durch kleine Straßen schlendern, Croissants teilen und viel zu viele Fotos machen.</p>
+            <button class="bucket-card__toggle" type="button">Als erledigt markieren</button>
+          </div>
+        </article>
+
+        <article class="bucket-card reveal" data-bucket-id="sunrise">
+          <div class="bucket-card__image" role="button" tabindex="0" aria-label="Erinnerungsfotos zum Sonnenaufgang öffnen">
+            <img src="images/moment-04.svg" alt="Platzhalterbild für einen Sonnenaufgang">
+            <span class="bucket-card__status">Noch offen</span>
+          </div>
+          <div class="bucket-card__content">
+            <p class="bucket-card__number">05</p>
+            <h3>Sonnenaufgang am Meer</h3>
+            <p>Früh aufstehen, eine Decke mitnehmen und zusehen, wie der Tag langsam beginnt.</p>
+            <button class="bucket-card__toggle" type="button">Als erledigt markieren</button>
+          </div>
+        </article>
+
+        <article class="bucket-card bucket-card--empty reveal" data-bucket-id="next-dream">
+          <div class="bucket-card__content">
+            <p class="bucket-card__number">06</p>
+            <h3>Platz für euren nächsten Traum</h3>
+            <p>Hier könnt ihr später einen weiteren Wunsch mit einem eigenen Bild ergänzen.</p>
+            <span class="bucket-card__status bucket-card__status--inline">Noch offen</span>
+            <button class="bucket-card__toggle" type="button">Als erledigt markieren</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Eine Liste, die mit jedem gemeinsamen Kapitel ein bisschen schöner wird.</p>
+      <a href="index.html">Zurück zur Geschichte ↑</a>
+    </footer>
+
+    <div class="travel-modal bucket-modal" role="dialog" aria-modal="true" aria-labelledby="bucket-modal-title" aria-hidden="true">
+      <div class="travel-modal__panel">
+        <button class="travel-modal__close bucket-modal__close" type="button" aria-label="Detailansicht schließen">×</button>
+        <div class="travel-modal__heading">
+          <div>
+            <p class="travel-modal__date bucket-modal__status"></p>
+            <h2 id="bucket-modal-title"></h2>
+          </div>
+        </div>
+        <p class="travel-modal__description bucket-modal__description"></p>
+        <div class="travel-modal__gallery bucket-modal__gallery"></div>
+        <p class="bucket-modal__empty"></p>
+      </div>
+    </div>
+
+    <script src="script.js?v=5"></script>
+    <script src="bucketlist-data.js?v=5"></script>
+    <script src="bucketlist-popup.js?v=5"></script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unsere gemeinsamen Reisen auf einer interaktiven Weltkarte.">
+    <title>Unsere Reisen | F&amp;J</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="subpage-hero subpage-hero--travel">
+      <nav class="navigation" aria-label="Hauptnavigation">
+        <a class="navigation__brand" href="index.html"><span>F</span>&amp;<span>J</span></a>
+        <div class="navigation__links">
+          <a class="navigation__link" href="index.html">Unsere Geschichte</a>
+          <a class="navigation__link" href="bucketlist.html">Bucketlist</a>
+          <a class="navigation__link navigation__link--active" href="reisen.html">Reisen</a>
+        </div>
+      </nav>
+      <div class="subpage-hero__content section-shell">
+        <p class="eyebrow">Unsere Wege durch die Welt</p>
+        <h1>Unsere Reisen</h1>
+      </div>
+    </header>
+
+    <main>
+      <section class="travel-intro section-shell reveal">
+        <div>
+          <p class="eyebrow">Erinnerungen entdecken</p>
+          <h2>Wo wir schon gemeinsam waren.</h2>
+        </div>
+      </section>
+
+      <section class="map-section section-shell reveal" aria-label="Unsere bereisten Länder">
+        <div class="map-section__header">
+          <p class="map-section__legend"><span></span> Gemeinsam bereist</p>
+        </div>
+        <div class="world-map-wrapper">
+          <svg
+            class="world-map"
+            viewBox="0 0 1000 500"
+            role="img"
+            aria-label="Interaktive Weltkarte mit unseren bereisten Ländern"
+          ></svg>
+          <p class="map-message">Karte wird geladen ...</p>
+          <div class="map-tooltip" role="tooltip"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Jeder Ort ist ein kleines Kapitel von uns.</p>
+      <a href="index.html">Zurück zur Geschichte ↑</a>
+    </footer>
+
+    <div class="travel-modal" role="dialog" aria-modal="true" aria-labelledby="travel-modal-title" aria-hidden="true">
+      <div class="travel-modal__panel">
+        <button class="travel-modal__close" type="button" aria-label="Reiseansicht schließen">×</button>
+        <div class="travel-modal__heading">
+          <div>
+            <p class="travel-modal__date"></p>
+            <h2 id="travel-modal-title"></h2>
+          </div>
+        </div>
+        <p class="travel-modal__description"></p>
+        <div class="travel-modal__gallery"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="travel-data.js"></script>
+    <script src="travel-map.js"></script>
+  </body>
+</html>
